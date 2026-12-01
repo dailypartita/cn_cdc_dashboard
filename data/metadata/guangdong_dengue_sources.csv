@@ -60,6 +60,7 @@ title,publish_date,url,file_path,months_covered,extract_method,verification_stat
 广东省卫生健康委公布2021年12月全省法定报告传染病疫情,2022-01-20,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3768057.html,data/raw/guangdong_dengue_reports/3768057.html,2021-12,html-table,extracted_monthly,
 广东省卫生健康委公布2021年7月全省法定报告传染病疫情,2021-08-17,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3482638.html,data/raw/guangdong_dengue_reports/3482638.html,2021-07,html-table,extracted_monthly,
 广东省卫生健康委公布2021年6月全省法定报告传染病疫情,2021-07-16,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3347405.html,data/raw/guangdong_dengue_reports/3347405.html,2021-06,html-table,extracted_monthly,
+广东省疾病预防控制局公布2026年10月全省法定传染病疫情概况,2026-11-24,https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4986895.html,data/raw/guangdong_dengue_reports/4986895.html,2026-10,docx-table,extracted_monthly,
 广东省疾病预防控制局公布2026年9月全省法定传染病疫情概况,2026-10-15,https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4978855.html,data/raw/guangdong_dengue_reports/4978855.html,2026-09,docx-table,extracted_monthly,
 广东省疾病预防控制局公布2026年8月全省法定传染病疫情概况,2026-09-09,https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4954432.html,data/raw/guangdong_dengue_reports/4954432.html,2026-08,docx-table,extracted_monthly,
 广东省疾病预防控制局公布2026年7月全省法定传染病疫情概况,2026-08-14,https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4943410.html,data/raw/guangdong_dengue_reports/4943410.html,2026-07,docx-table,extracted_monthly,

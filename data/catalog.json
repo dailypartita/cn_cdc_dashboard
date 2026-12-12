@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-11T08:06:48.446Z",
+  "synced_at": "2026-12-12T08:12:32.248Z",
   "source": {
     "sentinel": "https://www.chinacdc.cn/jksj/jksj04_14275/",
     "notifiable": "https://www.chinacdc.cn/jksj/jksj01/",
@@ -22,26 +22,26 @@
     "rows": 1188,
     "crawl": "ok",
     "error": null,
-    "unchanged": false,
+    "unchanged": true,
     "synced_at": "2026-12-11T08:06:48.446Z"
   },
   "notifiable": {
-    "latest_month": "2026-10",
-    "latest_label": "2026年10月",
-    "months": 274,
-    "rows": 2192,
+    "latest_month": "2026-11",
+    "latest_label": "2026年11月",
+    "months": 275,
+    "rows": 2251,
     "series": {
       "登革热": {
         "first_month": "2004-01",
-        "last_month": "2026-10",
-        "months": 274,
+        "last_month": "2026-11",
+        "months": 275,
         "continuous_from": "2004-01",
         "gaps": []
       },
       "流行性感冒": {
         "first_month": "2009-03",
-        "last_month": "2026-10",
-        "months": 212,
+        "last_month": "2026-11",
+        "months": 213,
         "continuous_from": "2009-03",
         "gaps": [],
         "definition_note": "2013年11月起甲型H1N1流感并入丙类流行性感冒，此前单独列报，未加进本列。2009年3月前仅有的散点月份未收录。来源把2010年11月误标成第二个2010-10，已按该月公报总计改回2010-11。"
@@ -49,8 +49,8 @@
     },
     "crawl": "ok",
     "error": null,
-    "unchanged": true,
-    "synced_at": "2026-11-11T22:32:04.577Z"
+    "unchanged": false,
+    "synced_at": "2026-12-12T08:12:32.248Z"
   },
   "cnic": {
     "latest_key": "2026-W44",
@@ -112,7 +112,7 @@
     "rows": 209,
     "crawl": "ok",
     "error": null,
-    "unchanged": false,
+    "unchanged": true,
     "synced_at": "2026-12-11T08:06:48.446Z",
     "history_note": "门急诊 ILI 新冠核酸阳性率自 2022-W49 起。没有找到更早的同一口径周序列，未并入 2020–2022 年每日确诊数。"
   },

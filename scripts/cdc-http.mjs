@@ -20,6 +20,15 @@ export async function fetchText(url, { retries = 3 } = {}) {
   throw lastErr;
 }
 
+/**
+ * chinacdc.cn answers a listing page past the last one with HTTP 404 or,
+ * since 2026-12, HTTP 403 (nginx). Page 1 is always valid, so callers use
+ * this only for pages after the first.
+ */
+export function isPastLastPage(err) {
+  return /HTTP (404|403)\b/.test(String(err?.message ?? err));
+}
+
 function githubAnnotation(command, message) {
   if (!process.env.GITHUB_ACTIONS) return;
   const text = String(message).replace(/\r?\n/g, " ");

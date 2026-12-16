@@ -232,11 +232,23 @@ export async function crawlCnicPages({
   return parsed;
 }
 
-export async function parseMissingPdfs(parsed, { cacheDir = DEFAULT_CACHE, pdfLimit = 8, rows = [] } = {}) {
-  const haveIli = new Set(rows.filter((row) => row.ili_south != null && row.ili_north != null).map((row) => weekKeyOf(row.year, row.week)));
-  const need = parsed
+/**
+ * Weeks that still need their PDF. Newest first: the limit must be spent on
+ * weeks not yet ingested, not on the oldest listing entries (which are
+ * already in the CSV).
+ */
+export function selectPdfTargets(parsed, { rows = [], pdfLimit = 8 } = {}) {
+  const haveIli = new Set(
+    rows.filter((row) => row.ili_south != null && row.ili_north != null).map((row) => weekKeyOf(row.year, row.week)),
+  );
+  return parsed
     .filter((item) => item.pdfUrl && !haveIli.has(weekKeyOf(item.link.year, item.link.week)))
+    .sort((a, b) => b.link.year - a.link.year || b.link.week - a.link.week)
     .slice(0, pdfLimit);
+}
+
+export async function parseMissingPdfs(parsed, { cacheDir = DEFAULT_CACHE, pdfLimit = 8, rows = [] } = {}) {
+  const need = selectPdfTargets(parsed, { rows, pdfLimit });
   const pdfRows = (
     await mapPool(need, 3, async (item) => {
       try {
@@ -251,7 +263,18 @@ export async function parseMissingPdfs(parsed, { cacheDir = DEFAULT_CACHE, pdfLi
   return pdfRows;
 }
 
-export async function crawlCnic({
+export function cnicCoverageError(listedKey, rows) {
+  if (!listedKey) return null;
+  const have = (rows ?? [])
+    .filter((row) => row.ili_south != null || row.ili_north != null || row.positivity_national != null)
+    .map((row) => weekKeyOf(row.year, row.week));
+  if (have.includes(listedKey)) return null;
+  const newest = have.sort().at(-1) ?? "none";
+  return `CNIC listing has ${listedKey} but parsed rows stop at ${newest}`;
+}
+
+/** Like crawlCnic, but also reports the newest week on the CNIC listing. */
+export async function crawlCnicDetailed({
   pages = 2,
   archive = false,
   pdf = true,
@@ -262,10 +285,20 @@ export async function crawlCnic({
   const parsed = await crawlCnicPages({ pages, archive, concurrency, cacheDir });
   let fresh = parsed.map((item) => item.row).filter(Boolean);
   if (pdf) {
-    const pdfRows = await parseMissingPdfs(parsed, { cacheDir, pdfLimit, rows: fresh });
+    // HTML pages carry no ILI% / lab table, so every week needs its PDF.
+    // Weeks already stored with ILI must not be re-parsed on every run.
+    const known = [...loadCnicBackfill(), ...loadCnicMain(), ...fresh];
+    const pdfRows = await parseMissingPdfs(parsed, { cacheDir, pdfLimit, rows: known });
     fresh = mergeCnicPreferIncoming(fresh, pdfRows);
   }
-  return fresh;
+  const newest = parsed
+    .map((item) => item.link)
+    .sort((a, b) => b.year - a.year || b.week - a.week)[0];
+  return { fresh, listedKey: newest ? weekKeyOf(newest.year, newest.week) : "" };
+}
+
+export async function crawlCnic(options = {}) {
+  return (await crawlCnicDetailed(options)).fresh;
 }
 
 export function writeOutputs(fresh = []) {

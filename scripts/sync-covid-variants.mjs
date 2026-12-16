@@ -15,7 +15,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { setTimeout as delay } from "node:timers/promises";
-import { fetchText } from "./cdc-http.mjs";
+import { fetchText, isPastLastPage } from "./cdc-http.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "data");
@@ -296,7 +296,7 @@ export async function listBulletins() {
     try {
       html = await fetchText(url);
     } catch (err) {
-      if (String(err.message).includes("404")) break;
+      if (i > 0 && isPastLastPage(err)) break;
       throw err;
     }
     if (i === 0) {

@@ -10,7 +10,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { setTimeout as delay } from "node:timers/promises";
-import { fetchText } from "./cdc-http.mjs";
+import { fetchText, isPastLastPage } from "./cdc-http.mjs";
 import { loadNotifiableBackfill, mergeNotifiableBackfill, recordsToCsv } from "./notifiable-backfill.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -250,7 +250,7 @@ export async function crawlNotifiable({ maxPages = 8, pauseMs = 400 } = {}) {
     try {
       html = await fetchText(url);
     } catch (err) {
-      if (String(err.message).includes("HTTP 404")) break;
+      if (page > 1 && isPastLastPage(err)) break;
       throw err;
     }
     const links = discoverLinks(html, url);

@@ -21,6 +21,7 @@ import { applySurveillanceFileFixes, rebuildSnapshots } from "./qa-data.mjs";
 import { githubError, githubWarning } from "./cdc-http.mjs";
 import { buildCatalog, catalogHasNewPeriods, readCatalog, summarize, writeCatalog } from "./catalog.mjs";
 import { variantCrawlBlocksSync } from "./sync-covid-variants.mjs";
+import { loadCnicMain } from "./cnic-weekly.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "data");
@@ -103,9 +104,15 @@ if (!snapshotsOnly) {
     githubWarning(`covid variant crawl skipped: ${err.message}`);
   }
   try {
-    const { crawlCnic, writeOutputs } = await import("./sync-cnic.mjs");
-    const fresh = await crawlCnic({ pages: 2, pdf: true, pdfLimit: 8 });
+    const { crawlCnicDetailed, cnicCoverageError, writeOutputs } = await import("./sync-cnic.mjs");
+    const { fresh, listedKey } = await crawlCnicDetailed({ pages: 2, pdf: true, pdfLimit: 8 });
     const result = writeOutputs(fresh);
+    // Do not let the weekly flu series fall behind the CNIC listing silently.
+    const stale = cnicCoverageError(listedKey, loadCnicMain());
+    if (stale) {
+      crawl.cnic = { crawl: "stale", error: stale };
+      githubError(`cnic sync stalled: ${stale}`);
+    }
     console.log(
       "cnic",
       result.coverage.ili?.first_key,

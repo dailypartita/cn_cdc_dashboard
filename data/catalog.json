@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-12T08:12:32.248Z",
+  "synced_at": "2026-12-16T10:18:46.523Z",
   "source": {
     "sentinel": "https://www.chinacdc.cn/jksj/jksj04_14275/",
     "notifiable": "https://www.chinacdc.cn/jksj/jksj01/",
@@ -15,15 +15,15 @@
   "sentinel": {
     "latest_key": "2026-W49",
     "latest_label": "2026年第49周",
-    "reference_date": "2026-11-29",
+    "reference_date": "2026-11-30",
     "target_end_date": "2026-12-06",
     "report_week": 49,
-    "weeks": 108,
-    "rows": 1188,
+    "weeks": 109,
+    "rows": 1199,
     "crawl": "ok",
     "error": null,
-    "unchanged": true,
-    "synced_at": "2026-12-11T08:06:48.446Z"
+    "unchanged": false,
+    "synced_at": "2026-12-16T10:18:46.523Z"
   },
   "notifiable": {
     "latest_month": "2026-11",
@@ -49,23 +49,23 @@
     },
     "crawl": "ok",
     "error": null,
-    "unchanged": false,
+    "unchanged": true,
     "synced_at": "2026-12-12T08:12:32.248Z"
   },
   "cnic": {
-    "latest_key": "2026-W44",
-    "latest_label": "2026年第44周",
-    "reference_date": "2026-10-26",
-    "target_end_date": "2026-11-01",
-    "report_week": 44,
-    "weeks": 893,
-    "rows": 893,
+    "latest_key": "2026-W49",
+    "latest_label": "2026年第49周",
+    "reference_date": "2026-11-30",
+    "target_end_date": "2026-12-06",
+    "report_week": 49,
+    "weeks": 898,
+    "rows": 898,
     "ili": {
       "first_key": "2010-W14",
-      "last_key": "2026-W44",
+      "last_key": "2026-W49",
       "reference_date": "2010-04-05",
-      "target_end_date": "2026-11-01",
-      "weeks": 862,
+      "target_end_date": "2026-12-06",
+      "weeks": 867,
       "gaps": [
         "2015-W03",
         "2017-W41/2017-W42"
@@ -73,10 +73,10 @@
     },
     "positivity": {
       "first_key": "2009-W36",
-      "last_key": "2026-W44",
+      "last_key": "2026-W49",
       "reference_date": "2009-08-31",
-      "target_end_date": "2026-11-01",
-      "weeks": 893,
+      "target_end_date": "2026-12-06",
+      "weeks": 898,
       "gaps": [
         "2009-W38",
         "2009-W53",
@@ -86,49 +86,49 @@
     "definition_note": "国家流感中心周报的哨点医院 ILI%（占门急诊）和 ILI 标本流感检测阳性率。不是多病原哨点「流感病毒」核酸阳性率，也不是法定传染病月报发病数。内科与儿内科分开报告的早期 ILI% 没有并入。与 Zenodo 10.5281/zenodo.22784835 重叠的字段以中国流感中心页面或 PDF 为准。",
     "crawl": "ok",
     "error": null,
-    "unchanged": true,
-    "synced_at": "2026-11-11T07:11:27.581Z"
+    "unchanged": false,
+    "synced_at": "2026-12-16T10:18:46.523Z"
   },
   "covid_variants": {
-    "latest_key": "2026-W44",
-    "latest_label": "2026年第44周",
-    "week_start": "2026-10-26",
+    "latest_key": "2026-W48",
+    "latest_label": "2026年第48周",
+    "week_start": "2026-11-23",
     "year": 2026,
-    "week": 44,
-    "weeks": 125,
-    "rows": 277,
+    "week": 48,
+    "weeks": 129,
+    "rows": 285,
     "crawl": "ok",
     "error": null,
-    "unchanged": true,
-    "synced_at": "2026-11-11T22:32:04.577Z"
+    "unchanged": false,
+    "synced_at": "2026-12-16T10:18:46.523Z"
   },
   "covid_positivity": {
     "latest_key": "2026-W49",
     "latest_label": "2026年第49周",
-    "reference_date": "2026-11-29",
+    "reference_date": "2026-11-30",
     "target_end_date": "2026-12-06",
     "report_week": 49,
-    "weeks": 209,
-    "rows": 209,
+    "weeks": 210,
+    "rows": 210,
     "crawl": "ok",
     "error": null,
-    "unchanged": true,
-    "synced_at": "2026-12-11T08:06:48.446Z",
+    "unchanged": false,
+    "synced_at": "2026-12-16T10:18:46.523Z",
     "history_note": "门急诊 ILI 新冠核酸阳性率自 2022-W49 起。没有找到更早的同一口径周序列，未并入 2020–2022 年每日确诊数。"
   },
   "guangdong_dengue": {
-    "latest_month": "2026-10",
-    "latest_label": "2026年10月",
+    "latest_month": "2026-11",
+    "latest_label": "2026年11月",
     "quality_status": "verified",
     "source_primary": "official_bulletin",
-    "months": 274,
-    "months_with_cases": 267,
+    "months": 275,
+    "months_with_cases": 268,
     "months_missing": 7,
-    "rows": 274,
+    "rows": 275,
     "definition_note": "广东省卫健委 / 疾控局法定传染病月报中的登革热本期发病数（含输入，除非脚注另有说明）。病例粒度是月度；日常同步只检查是否有新月报。缺失月留空，不插值、不用全国数代替。清洗主表优先官方月报，其次 Zenodo（≥2022-01），更早用公共卫生科学数据中心。",
     "crawl": "ok",
     "error": null,
-    "unchanged": true,
-    "synced_at": "2026-11-24T02:54:23.747Z"
+    "unchanged": false,
+    "synced_at": "2026-12-16T10:18:46.523Z"
   }
 }

@@ -16,7 +16,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { setTimeout as delay } from "node:timers/promises";
 import { applySurveillanceFileFixes, formatSurveillanceCsv, parseSurveillanceCsv, rebuildSnapshots } from "./qa-data.mjs";
-import { fetchText } from "./cdc-http.mjs";
+import { fetchText, isPastLastPage } from "./cdc-http.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "data");
@@ -209,7 +209,7 @@ export async function crawlSentinel({ maxPages = 12, pauseMs = 250 } = {}) {
     try {
       html = await fetchText(url);
     } catch (err) {
-      if (String(err.message).includes("HTTP 404")) break;
+      if (page > 1 && isPastLastPage(err)) break;
       throw err;
     }
     if (page === 1) {

@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-16T10:18:46.523Z",
+  "synced_at": "2026-12-17T20:24:01.356Z",
   "source": {
     "sentinel": "https://www.chinacdc.cn/jksj/jksj04_14275/",
     "notifiable": "https://www.chinacdc.cn/jksj/jksj01/",
@@ -13,17 +13,17 @@
     "guangdong_dengue_cdcp": "https://cdcp.gd.gov.cn/"
   },
   "sentinel": {
-    "latest_key": "2026-W49",
-    "latest_label": "2026年第49周",
-    "reference_date": "2026-11-30",
-    "target_end_date": "2026-12-06",
-    "report_week": 49,
-    "weeks": 109,
-    "rows": 1199,
+    "latest_key": "2026-W50",
+    "latest_label": "2026年第50周",
+    "reference_date": "2026-12-07",
+    "target_end_date": "2026-12-13",
+    "report_week": 50,
+    "weeks": 110,
+    "rows": 1210,
     "crawl": "ok",
     "error": null,
     "unchanged": false,
-    "synced_at": "2026-12-16T10:18:46.523Z"
+    "synced_at": "2026-12-17T20:24:01.356Z"
   },
   "notifiable": {
     "latest_month": "2026-11",
@@ -53,19 +53,19 @@
     "synced_at": "2026-12-12T08:12:32.248Z"
   },
   "cnic": {
-    "latest_key": "2026-W49",
-    "latest_label": "2026年第49周",
-    "reference_date": "2026-11-30",
-    "target_end_date": "2026-12-06",
-    "report_week": 49,
-    "weeks": 898,
-    "rows": 898,
+    "latest_key": "2026-W50",
+    "latest_label": "2026年第50周",
+    "reference_date": "2026-12-07",
+    "target_end_date": "2026-12-13",
+    "report_week": 50,
+    "weeks": 899,
+    "rows": 899,
     "ili": {
       "first_key": "2010-W14",
-      "last_key": "2026-W49",
+      "last_key": "2026-W50",
       "reference_date": "2010-04-05",
-      "target_end_date": "2026-12-06",
-      "weeks": 867,
+      "target_end_date": "2026-12-13",
+      "weeks": 868,
       "gaps": [
         "2015-W03",
         "2017-W41/2017-W42"
@@ -73,10 +73,10 @@
     },
     "positivity": {
       "first_key": "2009-W36",
-      "last_key": "2026-W49",
+      "last_key": "2026-W50",
       "reference_date": "2009-08-31",
-      "target_end_date": "2026-12-06",
-      "weeks": 898,
+      "target_end_date": "2026-12-13",
+      "weeks": 899,
       "gaps": [
         "2009-W38",
         "2009-W53",
@@ -87,7 +87,7 @@
     "crawl": "ok",
     "error": null,
     "unchanged": false,
-    "synced_at": "2026-12-16T10:18:46.523Z"
+    "synced_at": "2026-12-17T20:24:01.356Z"
   },
   "covid_variants": {
     "latest_key": "2026-W48",
@@ -99,21 +99,21 @@
     "rows": 285,
     "crawl": "ok",
     "error": null,
-    "unchanged": false,
+    "unchanged": true,
     "synced_at": "2026-12-16T10:18:46.523Z"
   },
   "covid_positivity": {
-    "latest_key": "2026-W49",
-    "latest_label": "2026年第49周",
-    "reference_date": "2026-11-30",
-    "target_end_date": "2026-12-06",
-    "report_week": 49,
-    "weeks": 210,
-    "rows": 210,
+    "latest_key": "2026-W50",
+    "latest_label": "2026年第50周",
+    "reference_date": "2026-12-07",
+    "target_end_date": "2026-12-13",
+    "report_week": 50,
+    "weeks": 211,
+    "rows": 211,
     "crawl": "ok",
     "error": null,
     "unchanged": false,
-    "synced_at": "2026-12-16T10:18:46.523Z",
+    "synced_at": "2026-12-17T20:24:01.356Z",
     "history_note": "门急诊 ILI 新冠核酸阳性率自 2022-W49 起。没有找到更早的同一口径周序列，未并入 2020–2022 年每日确诊数。"
   },
   "guangdong_dengue": {
@@ -128,7 +128,7 @@
     "definition_note": "广东省卫健委 / 疾控局法定传染病月报中的登革热本期发病数（含输入，除非脚注另有说明）。病例粒度是月度；日常同步只检查是否有新月报。缺失月留空，不插值、不用全国数代替。清洗主表优先官方月报，其次 Zenodo（≥2022-01），更早用公共卫生科学数据中心。",
     "crawl": "ok",
     "error": null,
-    "unchanged": false,
+    "unchanged": true,
     "synced_at": "2026-12-16T10:18:46.523Z"
   }
 }

@@ -1,8 +1,8 @@
 title,publish_date,url,file_path,months_covered,extract_method,verification_status,notes
-广东省疾病预防控制局公布2026年11月全省法定传染病疫情概况,2026-12-15,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4994128.html,data/raw/guangdong_dengue_reports/4994128.html,2026-11,docx-table,extracted_monthly,
-广东省疾病预防控制局公布2026年10月全省法定传染病疫情概况,2026-11-24,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4984169.html,data/raw/guangdong_dengue_reports/4984169_16d68439.html,2026-10,docx-table,extracted_monthly,
+广东省疾病预防控制局公布2026年11月全省法定传染病疫情概况,2026-12-15,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4994128.html,,,none,fetch_failed,<urlopen error [Errno -3] Temporary failure in name resolution>
+广东省疾病预防控制局公布2026年10月全省法定传染病疫情概况,2026-11-24,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4984169.html,,,none,fetch_failed,<urlopen error [Errno -3] Temporary failure in name resolution>
 广东省疾病预防控制局公布2026年9月全省法定传染病疫情概况,2026-10-15,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4967020.html,data/raw/guangdong_dengue_reports/4967020_62de8f28.html,2026-09,docx-table,extracted_monthly,
-广东省疾病预防控制局公布2026年8月全省法定传染病疫情概况,2026-09-09,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4953802.html,data/raw/guangdong_dengue_reports/4953802_416612b3.html,2026-08,docx-table,extracted_monthly,
+广东省疾病预防控制局公布2026年8月全省法定传染病疫情概况,2026-09-09,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4953802.html,data/raw/guangdong_dengue_reports/4953802_416612b3.html,2026-08,docx-table,extracted_monthly,附件下载失败 https://wsjkw.gd.gov.cn/attachment/0/624/624856/4953802.docx: <urlopen error [Errno 101] Network is unreachable>
 广东省疾病预防控制局公布2026年7月全省法定传染病疫情概况,2026-08-14,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4942475.html,data/raw/guangdong_dengue_reports/4942475_3289706b.html,2026-07,docx-table,extracted_monthly,
 广东省疾病预防控制局公布2026年6月全省法定传染病疫情概况,2026-07-14,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4924693.html,data/raw/guangdong_dengue_reports/4924693_56a9717f.html,2026-06,docx-table,extracted_monthly,
 广东省疾病预防控制局公布2026年5月全省法定传染病疫情概况,2026-06-16,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4912647.html,data/raw/guangdong_dengue_reports/4912647_770d0503.html,2026-05,docx-table,extracted_monthly,
@@ -12,7 +12,7 @@ title,publish_date,url,file_path,months_covered,extract_method,verification_stat
 广东省疾病预防控制局公布2026年1月全省法定传染病疫情概况,2026-02-12,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4856842.html,data/raw/guangdong_dengue_reports/4856842_855d5a48.html,2026-01,html-table,extracted_monthly,
 广东省疾病预防控制局公布2025年12月全省法定传染病疫情概况,2026-01-14,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4843083.html,data/raw/guangdong_dengue_reports/4843083_f3464ac3.html,2025-12,html-table,extracted_monthly,
 广东省疾病预防控制局公布2025年11月全省法定传染病疫情概况,2025-12-23,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4833662.html,data/raw/guangdong_dengue_reports/4833662_298fd5d7.html,2025-11,html-table,extracted_monthly,
-广东省疾病预防控制局公布2025年10月全省法定传染病疫情概况,2025-11-11,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4796639.html,data/raw/guangdong_dengue_reports/4796639_7f333396.html,2025-10,html-table,extracted_monthly,
+广东省疾病预防控制局公布2025年10月全省法定传染病疫情概况,,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4796639.html,,,none,fetch_failed,<urlopen error [Errno 101] Network is unreachable>
 广东省疾病预防控制局公布2025年9月全省法定传染病疫情概况,2025-10-14,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4784334.html,data/raw/guangdong_dengue_reports/4784334_a3429339.html,2025-09,html-table,extracted_monthly,
 广东省疾病预防控制局公布2025年8月全省法定传染病疫情概况,2025-09-15,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4772999.html,data/raw/guangdong_dengue_reports/4772999_e53a4d8a.html,2025-08,html-table,extracted_monthly,
 广东省疾病预防控制局公布2025年7月全省法定传染病疫情概况,2025-08-15,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4759034.html,data/raw/guangdong_dengue_reports/4759034_669e4bc5.html,2025-07,html-table,extracted_monthly,
@@ -35,7 +35,7 @@ title,publish_date,url,file_path,months_covered,extract_method,verification_stat
 广东省疾病预防控制局公布2024年2月全省法定传染病疫情概况,2024-03-25,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4395931.html,data/raw/guangdong_dengue_reports/4395931_6576b21a.html,2024-02,html-table,extracted_monthly,
 广东省疾病预防控制局公布2024年1月全省法定传染病疫情概况,2024-03-05,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4385843.html,data/raw/guangdong_dengue_reports/4385843_fe116f03.html,2024-01,html-table,extracted_monthly,
 广东省卫生健康委公布2023年12月全省法定传染病疫情概况,2024-01-17,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4336110.html,data/raw/guangdong_dengue_reports/4336110_6e98f11e.html,2023-12,html-table,extracted_monthly,
-广东省卫生健康委公布2023年11月全省法定传染病疫情概况,2023-12-25,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4305583.html,data/raw/guangdong_dengue_reports/4305583_63abedce.html,2023-11,html-table,extracted_monthly,
+广东省卫生健康委公布2023年11月全省法定传染病疫情概况,,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4305583.html,,,none,fetch_failed,<urlopen error [Errno 101] Network is unreachable>
 广东省卫生健康委公布2023年10月全省法定报告传染病疫情,2023-11-17,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4285731.html,data/raw/guangdong_dengue_reports/4285731_2b9bc805.html,2023-10,html-table,extracted_monthly,
 广东省卫生健康委公布2023年9月全省法定报告传染病疫情,2023-11-02,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4276120.html,data/raw/guangdong_dengue_reports/4276120_adb074f5.html,2023-09,html-table,extracted_monthly,
 广东省卫生健康委公布2023年8月全省法定报告传染病疫情,2023-09-26,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4259289.html,data/raw/guangdong_dengue_reports/4259289_6459f0a4.html,2023-08,html-table,extracted_monthly,
@@ -52,19 +52,17 @@ title,publish_date,url,file_path,months_covered,extract_method,verification_stat
 广东省卫生健康委公布2022年9月全省法定报告传染病疫情,2022-10-24,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4034216.html,data/raw/guangdong_dengue_reports/4034216_7a2c931b.html,2022-09,html-table,extracted_monthly,
 广东省卫生健康委公布2022年8月全省法定报告传染病疫情,2022-09-20,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4015235.html,data/raw/guangdong_dengue_reports/4015235_ef41013d.html,2022-08,html-table,extracted_monthly,
 广东省卫生健康委公布2022年7月全省法定报告传染病疫情,2022-08-19,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3997571.html,data/raw/guangdong_dengue_reports/3997571_23a8b792.html,2022-07,html-table,extracted_monthly,
-广东省卫生健康委公布2022年6月全省法定报告传染病疫情,2022-07-19,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3976043.html,data/raw/guangdong_dengue_reports/3976043_c8071609.html,2022-06,html-table,extracted_monthly,
-广东省卫生健康委公布2022年5月全省法定报告传染病疫情,2022-06-14,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3950041.html,data/raw/guangdong_dengue_reports/3950041_6afe856a.html,2022-05,html-table,extracted_monthly,
 广东省卫生健康委公布2022年4月全省法定报告传染病疫情,2022-05-20,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3934278.html,data/raw/guangdong_dengue_reports/3934278_dc830064.html,2022-04,html-table,extracted_monthly,
-广东省卫生健康委公布2022年3月全省法定报告传染病疫情,2022-04-18,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3913911.html,data/raw/guangdong_dengue_reports/3913911_44bb98c7.html,2022-03,html-table,extracted_monthly,
+广东省卫生健康委公布2022年3月全省法定报告传染病疫情,,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3913911.html,,,none,fetch_failed,<urlopen error [Errno 101] Network is unreachable>
 广东省卫生健康委公布2022年2月全省法定报告传染病疫情,2022-03-10,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3881277.html,data/raw/guangdong_dengue_reports/3881277_d305bc39.html,2022-02,html-table,extracted_monthly,
 广东省卫生健康委员会公布2021年和2022年1月全省法定报告传染病疫情,2022-02-24,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3823980.html,data/raw/guangdong_dengue_reports/3823980_95b7d363.html,2022-01,annual-excluded+html-table,extracted_monthly,全年对照表未写入月表：2021年登革热发病数17；2020年登革热发病数58
 广东省卫生健康委公布2021年12月全省法定报告传染病疫情,2022-01-20,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3768057.html,data/raw/guangdong_dengue_reports/3768057_fd84f59c.html,2021-12,html-table,extracted_monthly,
 广东省卫生健康委公布2021年7月全省法定报告传染病疫情,2021-08-17,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3482638.html,data/raw/guangdong_dengue_reports/3482638_84109657.html,2021-07,html-table,extracted_monthly,
 广东省卫生健康委公布2021年6月全省法定报告传染病疫情,2021-07-16,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3347405.html,data/raw/guangdong_dengue_reports/3347405_728e4fc1.html,2021-06,html-table,extracted_monthly,
-广东省疾病预防控制局公布2026年11月全省法定传染病疫情概况,2026-12-15,https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_5008907.html,data/raw/guangdong_dengue_reports/5008907.html,2026-11,docx-table,extracted_monthly,
+广东省疾病预防控制局公布2026年11月全省法定传染病疫情概况,2026-12-15,https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_5008907.html,,,none,fetch_failed,<urlopen error [Errno -3] Temporary failure in name resolution>
 广东省疾病预防控制局公布2026年10月全省法定传染病疫情概况,2026-11-24,https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4986895.html,data/raw/guangdong_dengue_reports/4986895.html,2026-10,docx-table,extracted_monthly,
 广东省疾病预防控制局公布2026年9月全省法定传染病疫情概况,2026-10-15,https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4978855.html,data/raw/guangdong_dengue_reports/4978855.html,2026-09,docx-table,extracted_monthly,
-广东省疾病预防控制局公布2026年8月全省法定传染病疫情概况,2026-09-09,https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4954432.html,data/raw/guangdong_dengue_reports/4954432.html,2026-08,docx-table,extracted_monthly,
+广东省疾病预防控制局公布2026年8月全省法定传染病疫情概况,2026-09-09,https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4954432.html,data/raw/guangdong_dengue_reports/4954432.html,2026-08,docx-table,extracted_monthly,附件下载失败 https://cdcp.gd.gov.cn/attachment/0/624/624997/4954432.docx: <urlopen error [Errno 101] Network is unreachable>
 广东省疾病预防控制局公布2026年7月全省法定传染病疫情概况,2026-08-14,https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4943410.html,data/raw/guangdong_dengue_reports/4943410.html,2026-07,docx-table,extracted_monthly,
 广东省疾病预防控制局公布2026年6月全省法定传染病疫情概况,2026-07-14,https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4925213.html,data/raw/guangdong_dengue_reports/4925213.html,2026-06,docx-table,extracted_monthly,
 广东省疾病预防控制局公布2026年5月全省法定传染病疫情概况,2026-06-16,https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4915382.html,data/raw/guangdong_dengue_reports/4915382.html,2026-05,docx-table,extracted_monthly,
@@ -81,5 +79,5 @@ title,publish_date,url,file_path,months_covered,extract_method,verification_stat
 广东省疾病预防控制局公布2026年5月全省法定传染病疫情概况,2026-06-16,https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4912683.html,data/raw/guangdong_dengue_reports/4912683.html,2026-05,docx-table,extracted_monthly,
 广东省疾病预防控制局公布2026年4月全省法定传染病疫情概况,2026-05-14,https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4897046.html,data/raw/guangdong_dengue_reports/4897046.html,2026-04,html-table,extracted_monthly,
 广东省疾病预防控制局公布2026年3月全省法定传染病疫情概况,2026-04-15,https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4884585.html,data/raw/guangdong_dengue_reports/4884585.html,2026-03,html-table,extracted_monthly,
-广东省疾病预防控制局公布2026年2月全省法定传染病疫情概况,2026-03-11,https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4866090.html,data/raw/guangdong_dengue_reports/4866090.html,2026-02,html-table,extracted_monthly,
+广东省疾病预防控制局公布2026年2月全省法定传染病疫情概况,2026-03-11,https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4866090.html,,,none,fetch_failed,<urlopen error [Errno 101] Network is unreachable>
 广东省疾病预防控制局公布2026年1月全省法定传染病疫情概况,2026-02-12,https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4856844.html,data/raw/guangdong_dengue_reports/4856844.html,2026-01,html-table,extracted_monthly,

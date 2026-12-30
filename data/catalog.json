@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-24T21:08:04.725Z",
+  "synced_at": "2026-12-30T22:16:03.075Z",
   "source": {
     "sentinel": "https://www.chinacdc.cn/jksj/jksj04_14275/",
     "notifiable": "https://www.chinacdc.cn/jksj/jksj01/",
@@ -22,7 +22,7 @@
     "rows": 1221,
     "crawl": "ok",
     "error": null,
-    "unchanged": false,
+    "unchanged": true,
     "synced_at": "2026-12-24T21:08:04.725Z"
   },
   "notifiable": {
@@ -86,7 +86,7 @@
     "definition_note": "国家流感中心周报的哨点医院 ILI%（占门急诊）和 ILI 标本流感检测阳性率。不是多病原哨点「流感病毒」核酸阳性率，也不是法定传染病月报发病数。内科与儿内科分开报告的早期 ILI% 没有并入。与 Zenodo 10.5281/zenodo.22784835 重叠的字段以中国流感中心页面或 PDF 为准。",
     "crawl": "ok",
     "error": null,
-    "unchanged": false,
+    "unchanged": true,
     "synced_at": "2026-12-24T21:08:04.725Z"
   },
   "covid_variants": {
@@ -112,7 +112,7 @@
     "rows": 212,
     "crawl": "ok",
     "error": null,
-    "unchanged": false,
+    "unchanged": true,
     "synced_at": "2026-12-24T21:08:04.725Z",
     "history_note": "门急诊 ILI 新冠核酸阳性率自 2022-W49 起。没有找到更早的同一口径周序列，未并入 2020–2022 年每日确诊数。"
   },
@@ -122,13 +122,13 @@
     "quality_status": "verified",
     "source_primary": "official_bulletin",
     "months": 275,
-    "months_with_cases": 268,
-    "months_missing": 7,
+    "months_with_cases": 267,
+    "months_missing": 8,
     "rows": 275,
     "definition_note": "广东省卫健委 / 疾控局法定传染病月报中的登革热本期发病数（含输入，除非脚注另有说明）。病例粒度是月度；日常同步只检查是否有新月报。缺失月留空，不插值、不用全国数代替。清洗主表优先官方月报，其次 Zenodo（≥2022-01），更早用公共卫生科学数据中心。",
     "crawl": "ok",
     "error": null,
-    "unchanged": true,
-    "synced_at": "2026-12-16T10:18:46.523Z"
+    "unchanged": false,
+    "synced_at": "2026-12-30T22:16:03.075Z"
   }
 }

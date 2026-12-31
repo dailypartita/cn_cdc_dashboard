@@ -217,12 +217,12 @@
 2021-12,GD,1,official_bulletin,verified,1,1,1,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3768057.html,脚注：登革热病例均为境外输入
 2022-01,GD,0,official_bulletin,verified_zero,,0,0,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3823980.html,
 2022-02,GD,0,official_bulletin,verified_zero,,0,0,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3881277.html,
-2022-03,GD,0,zenodo_2016_2024,external_open,,0,,https://doi.org/10.5281/zenodo.18391003,
+2022-03,GD,0,official_bulletin,verified_zero,,0,0,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3913911.html,
 2022-04,GD,0,official_bulletin,verified_zero,,0,0,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3934278.html,
-2022-05,GD,1,zenodo_2016_2024,external_open,,1,,https://doi.org/10.5281/zenodo.18391003,
-2022-06,GD,0,zenodo_2016_2024,external_open,,0,,https://doi.org/10.5281/zenodo.18391003,
+2022-05,GD,1,official_bulletin,verified,,1,1,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3950041.html,
+2022-06,GD,0,official_bulletin,verified_zero,,0,0,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3976043.html,
 2022-07,GD,1,official_bulletin,verified,,1,1,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3997571.html,脚注：登革热病例均为境外输入
-2022-08,GD,1,official_bulletin,verified,,1,1,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4015235.html,脚注：登革热病例均为境外输入
+2022-08,GD,1,zenodo_2016_2024,external_open,,1,,https://doi.org/10.5281/zenodo.18391003,
 2022-09,GD,4,official_bulletin,verified,,4,4,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4034216.html,脚注：登革热病例均为境外输入
 2022-10,GD,2,official_bulletin,verified,,2,2,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4054286.html,脚注：登革热病例均为境外输入
 2022-11,GD,1,official_bulletin,verified,,1,1,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4073150.html,脚注：登革热病例均为境外输入
@@ -237,7 +237,7 @@
 2023-08,GD,184,official_bulletin,verified,,184,184,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4259289.html,
 2023-09,GD,650,official_bulletin,verified,,650,650,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4276120.html,
 2023-10,GD,2037,official_bulletin,verified,,2037,2037,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4285731.html,
-2023-11,GD,1147,zenodo_2016_2024,external_open,,1147,,https://doi.org/10.5281/zenodo.18391003,
+2023-11,GD,1147,official_bulletin,verified,,1147,1147,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4305583.html,
 2023-12,GD,109,official_bulletin,verified,,109,109,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4336110.html,
 2024-01,GD,6,official_bulletin,verified,,6,6,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4385843.html,
 2024-02,GD,6,official_bulletin,verified,,6,6,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4395931.html,脚注：登革热病例均为境外输入
@@ -260,11 +260,11 @@
 2025-07,GD,394,official_bulletin,verified,,,394,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4759034.html,
 2025-08,GD,671,official_bulletin,verified,,,671,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4772999.html,
 2025-09,GD,658,official_bulletin,verified,,,658,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4784334.html,脚注说明法定传染病目录按2025年修订版调整为40种，登革热仍在表内，未见单独修订登革热统计
-2025-10,GD,,,missing,,,,,无可用来源，未补 0、未插值
+2025-10,GD,1610,official_bulletin,verified,,,1610,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4796639.html,脚注说明法定传染病目录按2025年修订版调整为40种，登革热仍在表内，未见单独修订登革热统计
 2025-11,GD,425,official_bulletin,verified,,,425,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4833662.html,脚注说明法定传染病目录按2025年修订版调整为40种，登革热仍在表内，未见单独修订登革热统计
 2025-12,GD,61,official_bulletin,verified,,,61,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4843083.html,脚注说明法定传染病目录按2025年修订版调整为40种，登革热仍在表内，未见单独修订登革热统计
 2026-01,GD,18,official_bulletin,verified,,,18,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4856842.html,一致来源：https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4859216.html；https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4856844.html
-2026-02,GD,14,official_bulletin,verified,,,14,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4866088.html,一致来源：https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4866947.html
+2026-02,GD,14,official_bulletin,verified,,,14,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4866088.html,一致来源：https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4866947.html；https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4866090.html
 2026-03,GD,16,official_bulletin,verified,,,16,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4884583.html,一致来源：https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4885928.html；https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4884585.html
 2026-04,GD,36,official_bulletin,verified,,,36,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4897042.html,一致来源：https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4897578.html；https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4897046.html
 2026-05,GD,46,official_bulletin,verified,,,46,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4912647.html,一致来源：https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4915382.html；https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4912683.html
@@ -272,5 +272,5 @@
 2026-07,GD,100,official_bulletin,verified,,,100,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4942475.html,一致来源：https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4943410.html；https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4942477.html
 2026-08,GD,150,official_bulletin,verified,,,150,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4953802.html,一致来源：https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4954432.html；https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4953804.html
 2026-09,GD,155,official_bulletin,verified,,,155,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4967020.html,一致来源：https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4978855.html；https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4967023.html
-2026-10,GD,154,official_bulletin,verified,,,154,https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4986895.html,一致来源：https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4984171.html
-2026-11,GD,56,official_bulletin,verified,,,56,https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4994131.html,
+2026-10,GD,154,official_bulletin,verified,,,154,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4984169.html,一致来源：https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_4986895.html；https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4984171.html
+2026-11,GD,56,official_bulletin,verified,,,56,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4994128.html,一致来源：https://cdcp.gd.gov.cn/zwgk/sjfb/content/post_5008907.html；https://cdcp.gd.gov.cn/zwgk/yqxx/content/post_4994131.html

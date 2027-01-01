@@ -50,7 +50,7 @@ title,publish_date,url,file_path,months_covered,extract_method,verification_stat
 广东省卫生健康委公布2022年11月全省法定报告传染病疫情,2022-12-30,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4073150.html,data/raw/guangdong_dengue_reports/4073150_16ff2582.html,2022-11,html-table,extracted_monthly,
 广东省卫生健康委公布2022年10月全省法定报告传染病疫情,2022-11-28,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4054286.html,data/raw/guangdong_dengue_reports/4054286_709d908c.html,2022-10,html-table,extracted_monthly,
 广东省卫生健康委公布2022年9月全省法定报告传染病疫情,2022-10-24,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4034216.html,data/raw/guangdong_dengue_reports/4034216_7a2c931b.html,2022-09,html-table,extracted_monthly,
-广东省卫生健康委公布2022年8月全省法定报告传染病疫情,,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4015235.html,,,none,fetch_failed,The read operation timed out
+广东省卫生健康委公布2022年8月全省法定报告传染病疫情,2022-09-20,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_4015235.html,data/raw/guangdong_dengue_reports/4015235_ef41013d.html,2022-08,html-table,extracted_monthly,
 广东省卫生健康委公布2022年7月全省法定报告传染病疫情,2022-08-19,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3997571.html,data/raw/guangdong_dengue_reports/3997571_23a8b792.html,2022-07,html-table,extracted_monthly,
 广东省卫生健康委公布2022年6月全省法定报告传染病疫情,2022-07-19,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3976043.html,data/raw/guangdong_dengue_reports/3976043_c8071609.html,2022-06,html-table,extracted_monthly,
 广东省卫生健康委公布2022年5月全省法定报告传染病疫情,2022-06-14,https://wsjkw.gd.gov.cn/zwyw_yqxx/content/post_3950041.html,data/raw/guangdong_dengue_reports/3950041_6afe856a.html,2022-05,html-table,extracted_monthly,
